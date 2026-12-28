@@ -15,6 +15,7 @@ int main()
         {
             cin >> ar[i][j];
         }
+
     }
 
     // Calculate diagonal sum
